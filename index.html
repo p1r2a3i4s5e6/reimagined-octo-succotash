@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praise Akpadiaha | 3D Frontend Developer Portfolio</title>
+  <meta name="description" content="3D Portfolio of Praise Akpadiaha — Frontend Developer crafting responsive, interactive websites using HTML, CSS, and JavaScript." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 3D WebGL Background Canvas -->
+  <canvas id="bg-3d" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Praise Akpadiaha Home">
+        <span class="brand-mark">PA</span>
+        <span class="brand-text">Praise<span>.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Websites</a>
+        <a href="#skills">3D Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-gold">Let's Talk</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span>Frontend Developer &bull; HTML &bull; CSS &bull; JavaScript</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Praise Akpadiaha</span>.
+            <br />I build modern <span class="outline-text">3D &amp; Interactive</span> websites.
+          </h1>
+
+          <p class="hero-subtitle">
+            I transform ideas into fast, responsive, and visually memorable web experiences using clean
+            <strong>HTML5</strong>, expressive <strong>CSS3</strong>, and dynamic <strong>JavaScript</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-gold">
+              <span>Explore My Websites</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Connect With Me</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">HTML5</span>
+              <span class="metric-label">Semantic Structure</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">CSS3</span>
+              <span class="metric-label">3D &amp; Motion UI</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">JS ES6+</span>
+              <span class="metric-label">Interactive Logic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Portrait Card -->
+        <div class="hero-visual reveal">
+          <div class="portrait-stage" data-tilt data-tilt-max="12">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <div class="portrait-sheen" aria-hidden="true"></div>
+              <img
+                src="assets/praise-akpadiaha.jpg"
+                alt="Praise Akpadiaha — Frontend Developer portrait in a black suit"
+                class="portrait-img"
+              />
+              <div class="portrait-overlay">
+                <span class="portrait-badge">
+                  <span class="pulse-dot"></span> Available for Projects
+                </span>
+                <div class="portrait-caption">
+                  <strong>Praise Akpadiaha</strong>
+                  <span>Frontend Web Developer</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating 3D Code Pills -->
+            <div class="float-pill pill-html" aria-hidden="true">
+              <span class="code-dot html"></span> &lt;html5/&gt;
+            </div>
+            <div class="float-pill pill-css" aria-hidden="true">
+              <span class="code-dot css"></span> .css3-3d
+            </div>
+            <div class="float-pill pill-js" aria-hidden="true">
+              <span class="code-dot js"></span> js()
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span>Scroll to explore</span>
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-frame reveal" data-tilt data-tilt-max="8">
+          <div class="about-photo-wrap">
+            <img
+              src="assets/praise-akpadiaha.jpg"
+              alt="Praise Akpadiaha — Studio Portrait"
+              class="about-photo"
+              loading="lazy"
+            />
+            <div class="about-photo-vignette"></div>
+            <div class="about-tag-card">
+              <span class="mono">// praise_akpadiaha.js</span>
+              <p>"Every pixel has a purpose, and every interaction should feel effortless."</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-kicker">01 / ABOUT ME</span>
+          <h2 class="section-title">Crafting Websites That Stand Out in Depth &amp; Speed</h2>
+          <p class="about-lead">
+            I'm <strong>Praise Akpadiaha</strong>, a dedicated Frontend Developer focused on building
+            custom websites that combine sharp visual design with rock-solid code.
+          </p>
+          <p class="about-text">
+            Whether it's a high-converting business landing page, an interactive portfolio, a sleek
+            e-commerce storefront, or a custom web application, I engineer every interface from the
+            ground up with semantic <strong>HTML</strong>, precision <strong>CSS</strong> layouts and
+            3D animations, and clean, modular <strong>JavaScript</strong>.
+          </p>
+
+          <div class="principles-grid">
+            <div class="principle-card">
+              <div class="principle-icon">01</div>
+              <h3>Pixel-Perfect UI</h3>
+              <p>Mobile-first responsive layouts that look crisp on phones, tablets, and 4K displays.</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">02</div>
+              <h3>3D &amp; Motion</h3>
+              <p>Smooth CSS 3D perspective, micro-interactions, and WebGL depth without sacrificing speed.</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">03</div>
+              <h3>Clean JavaScript</h3>
+              <p>Interactive DOM logic, API integrations, dynamic filtering, and smooth state handling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Websites I Build Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">02 / WEBSITES I BUILD</span>
+            <h2 class="section-title">Featured Frontend Projects</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="landing" role="tab" aria-selected="false">Landing Pages</button>
+            <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-Commerce</button>
+            <button class="filter-btn" data-filter="webapp" role="tab" aria-selected="false">Web Apps</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="ecommerce" data-tilt data-tilt-max="10" data-project="0">
+            <div class="project-preview preview-1">
+              <div class="preview-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="preview-mockup">
+                  <span class="mock-badge">LUXURY STORE</span>
+                  <div class="mock-hero-box"></div>
+                  <div class="mock-row"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS Grid</span><span>JavaScript</span>
+              </div>
+              <h3>Noir Atelier — Luxury Fashion Store</h3>
+              <p>A sleek e-commerce storefront featuring 3D product tilt cards, live cart drawer, size selector, and instant search filtering.</p>
+              <button class="project-link" type="button">Inspect Build &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="landing" data-tilt data-tilt-max="10" data-project="1">
+            <div class="project-preview preview-2">
+              <div class="preview-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="preview-mockup">
+                  <span class="mock-badge">AGENCY 3D</span>
+                  <div class="mock-hero-box alt"></div>
+                  <div class="mock-row"><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS 3D</span><span>JS Scroll</span>
+              </div>
+              <h3>Vanguard Studio — Creative Agency</h3>
+              <p>High-impact agency landing page with scroll-triggered reveals, custom cursor effects, and smooth section transitions.</p>
+              <button class="project-link" type="button">Inspect Build &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="webapp" data-tilt data-tilt-max="10" data-project="2">
+            <div class="project-preview preview-3">
+              <div class="preview-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="preview-mockup">
+                  <span class="mock-badge">ANALYTICS UI</span>
+                  <div class="mock-chart">
+                    <div class="bar b1"></div><div class="bar b2"></div><div class="bar b3"></div><div class="bar b4"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS Variables</span><span>JS Charts</span>
+              </div>
+              <h3>PulseMetrics — SaaS Dashboard</h3>
+              <p>Interactive analytics dashboard with dynamic data switching, theme toggles, and responsive sidebar navigation.</p>
+              <button class="project-link" type="button">Inspect Build &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="landing" data-tilt data-tilt-max="10" data-project="3">
+            <div class="project-preview preview-4">
+              <div class="preview-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="preview-mockup">
+                  <span class="mock-badge">HOSPITALITY</span>
+                  <div class="mock-hero-box warm"></div>
+                  <div class="mock-row"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>Flexbox</span><span>JS Booking</span>
+              </div>
+              <h3>Saffron &amp; Ember — Fine Dining</h3>
+              <p>Editorial restaurant website with interactive menu tabs, parallax hero imagery, and a JavaScript table reservation flow.</p>
+              <button class="project-link" type="button">Inspect Build &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal" data-category="webapp" data-tilt data-tilt-max="10" data-project="4">
+            <div class="project-preview preview-5">
+              <div class="preview-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="preview-mockup">
+                  <span class="mock-badge">REAL ESTATE</span>
+                  <div class="mock-hero-box slate"></div>
+                  <div class="mock-row"><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS Grid</span><span>JS Filter</span>
+              </div>
+              <h3>Apex Estates — Property Explorer</h3>
+              <p>Modern property listing platform with multi-criteria JavaScript filtering, favorites saving, and 3D card previews.</p>
+              <button class="project-link" type="button">Inspect Build &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal" data-category="ecommerce" data-tilt data-tilt-max="10" data-project="5">
+            <div class="project-preview preview-6">
+              <div class="preview-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="preview-mockup">
+                  <span class="mock-badge">TECH GEAR</span>
+                  <div class="mock-hero-box gold"></div>
+                  <div class="mock-row"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>Glassmorphism</span><span>JS Audio</span>
+              </div>
+              <h3>Aura Sound — Audio Showcase</h3>
+              <p>Product launch website with interactive 3D hardware showcase, color variant switcher, and smooth scroll storytelling.</p>
+              <button class="project-link" type="button">Inspect Build &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Tech Stack Section -->
+    <section class="skills section" id="skills">
+      <div class="container skills-grid">
+        <div class="skills-info reveal">
+          <span class="section-kicker">03 / CORE TECHNOLOGIES</span>
+          <h2 class="section-title">Interactive 3D Tech Stack</h2>
+          <p class="skills-desc">
+            Drag or click the 3D cube to explore how I use <strong>HTML</strong>, <strong>CSS</strong>,
+            and <strong>JavaScript</strong> to engineer fast, engaging websites.
+          </p>
+
+          <div class="cube-controls" role="group" aria-label="Rotate 3D tech cube">
+            <button class="cube-btn active" data-face="front">HTML5</button>
+            <button class="cube-btn" data-face="right">CSS3</button>
+            <button class="cube-btn" data-face="back">JavaScript</button>
+            <button class="cube-btn" data-face="left">3D &amp; Motion</button>
+            <button class="cube-btn" data-face="top">Responsive</button>
+            <button class="cube-btn" data-face="bottom">Performance</button>
+          </div>
+
+          <div class="skill-detail-box" id="skill-detail-box">
+            <h3 id="skill-detail-title">HTML5 — Semantic Architecture</h3>
+            <p id="skill-detail-text">
+              Accessible landmarks, SEO-friendly metadata, clean document structure, and modern media elements that give every website a rock-solid foundation.
+            </p>
+          </div>
+        </div>
+
+        <div class="cube-stage reveal">
+          <div class="cube-wrapper" id="cube-wrapper" aria-label="Interactive 3D Cube">
+            <div class="cube" id="tech-cube">
+              <div class="cube-face front">
+                <span class="face-code">&lt;HTML5/&gt;</span>
+                <span class="face-sub">Semantic &amp; SEO</span>
+              </div>
+              <div class="cube-face right">
+                <span class="face-code">.CSS3{}</span>
+                <span class="face-sub">Grid, Flex &amp; 3D</span>
+              </div>
+              <div class="cube-face back">
+                <span class="face-code">JS(ES6+)</span>
+                <span class="face-sub">DOM &amp; Logic</span>
+              </div>
+              <div class="cube-face left">
+                <span class="face-code">3D / UI</span>
+                <span class="face-sub">WebGL &amp; Tilt</span>
+              </div>
+              <div class="cube-face top">
+                <span class="face-code">@media</span>
+                <span class="face-sub">Mobile First</span>
+              </div>
+              <div class="cube-face bottom">
+                <span class="face-code">100ms</span>
+                <span class="face-sub">Fast &amp; Clean</span>
+              </div>
+            </div>
+          </div>
+          <p class="cube-hint">Tip: Drag the 3D cube or click a button</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Social Media Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-header reveal">
+          <span class="section-kicker">04 / GET IN TOUCH</span>
+          <h2 class="section-title">Connect With Praise Akpadiaha</h2>
+          <p class="contact-subtitle">
+            Need a modern website built with HTML, CSS, and JavaScript? Reach out directly on any of my social platforms or send a quick project brief below.
+          </p>
+        </div>
+
+        <!-- 5 Social Platform Cards: WhatsApp, TikTok, Instagram, Facebook, LinkedIn -->
+        <div class="socials-grid reveal">
+          <a href="https://wa.me/2340000000000?text=Hi%20Praise%20Akpadiaha%2C%20I%20would%20like%20to%20discuss%20a%20website%20project!" target="_blank" rel="noopener noreferrer" class="social-card whatsapp" data-tilt data-tilt-max="8">
+            <div class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.12c-.25.7-1.43 1.34-1.99 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.35-5.16-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43z"/></svg>
+            </div>
+            <div class="social-meta">
+              <h3>WhatsApp</h3>
+              <span>Chat directly for quotes</span>
+            </div>
+            <span class="social-arrow">&nearr;</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@praiseakpadiaha" target="_blank" rel="noopener noreferrer" class="social-card tiktok" data-tilt data-tilt-max="8">
+            <div class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+            </div>
+            <div class="social-meta">
+              <h3>TikTok</h3>
+              <span>@praiseakpadiaha</span>
+            </div>
+            <span class="social-arrow">&nearr;</span>
+          </a>
+
+          <a href="https://www.instagram.com/praiseakpadiaha" target="_blank" rel="noopener noreferrer" class="social-card instagram" data-tilt data-tilt-max="8">
+            <div class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+            </div>
+            <div class="social-meta">
+              <h3>Instagram</h3>
+              <span>@praiseakpadiaha</span>
+            </div>
+            <span class="social-arrow">&nearr;</span>
+          </a>
+
+          <a href="https://www.facebook.com/praiseakpadiaha" target="_blank" rel="noopener noreferrer" class="social-card facebook" data-tilt data-tilt-max="8">
+            <div class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </div>
+            <div class="social-meta">
+              <h3>Facebook</h3>
+              <span>Praise Akpadiaha</span>
+            </div>
+            <span class="social-arrow">&nearr;</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/praiseakpadiaha" target="_blank" rel="noopener noreferrer" class="social-card linkedin" data-tilt data-tilt-max="8">
+            <div class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </div>
+            <div class="social-meta">
+              <h3>LinkedIn</h3>
+              <span>in/praiseakpadiaha</span>
+            </div>
+            <span class="social-arrow">&nearr;</span>
+          </a>
+        </div>
+
+        <!-- Quick Project Inquiry Box -->
+        <div class="contact-form-card reveal">
+          <div class="form-intro">
+            <h3>Start a Website Project</h3>
+            <p>Fill out your project idea below and send it straight to my WhatsApp or copy the brief.</p>
+          </div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="client-name">Your Name</label>
+                <input type="text" id="client-name" name="name" placeholder="e.g. Alex Morgan" required />
+              </div>
+              <div class="field">
+                <label for="project-type">Website Type</label>
+                <select id="project-type" name="type">
+                  <option value="Business Landing Page">Business Landing Page</option>
+                  <option value="E-Commerce Storefront">E-Commerce Storefront</option>
+                  <option value="Personal / 3D Portfolio">Personal / 3D Portfolio</option>
+                  <option value="Interactive Web App">Interactive Web App</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="project-details">Project Details</label>
+              <textarea id="project-details" name="details" rows="3" placeholder="Tell me about the website you want to build..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold">Send via WhatsApp</button>
+              <button type="button" id="copy-brief-btn" class="btn btn-ghost">Copy Brief</button>
+              <span class="form-feedback" id="form-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> <strong>Praise Akpadiaha</strong>. Crafted with HTML, CSS &amp; JavaScript.</p>
+      <a href="#hero" class="back-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <span class="modal-kicker" id="modal-category">PROJECT</span>
+      <h3 class="modal-title" id="modal-title">Project Title</h3>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-section">
+        <h4>Key Highlights</h4>
+        <ul class="modal-features" id="modal-features"></ul>
+      </div>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-gold" id="modal-cta">Request Similar Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js CDN for 3D WebGL Scene -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
